@@ -1,0 +1,37 @@
+project:
+  type: website
+  output-dir: docs
+  resources:
+    - files/*
+
+website:
+  title: "Brynna Bentz"
+  description: "Portfolio of Brynna Bentz, a mechanical engineering student at Penn State Berks focused on computational fluid dynamics and flow analysis."
+  navbar:
+    title: "Brynna Bentz"
+    background: "#ffffff"
+    foreground: "#1f2933"
+    left:
+      - text: "About"
+        href: index.qmd
+      - text: "CV"
+        href: cv.qmd
+      - text: "Research & Projects"
+        href: research.qmd
+      - text: "Service"
+        href: service.qmd
+  page-footer:
+    border: false
+    center: |
+      © 2026 Brynna Bentz · [Email](mailto:brynna.bentz@gmail.com) · [LinkedIn](https://www.linkedin.com/in/brynnabentz/)
+
+format:
+  html:
+    theme: [default, theme.scss]
+    include-in-header: header.html
+    lightbox: true
+    toc: false
+    smooth-scroll: true
+    page-layout: article
+    title-block-banner: false
+    lang: en

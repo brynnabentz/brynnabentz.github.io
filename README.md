@@ -1,6 +1,6 @@
 # Brynna Bentz portfolio site
 
-## Edit the text
+## Edit the text (the site styling lives inside header.html)
 Open index.qmd (About), research.qmd, service.qmd or cv.qmd in any text editor (VS Code is free). The text is plain Markdown. Photos live in images/.
 
 ## Rebuild the site
