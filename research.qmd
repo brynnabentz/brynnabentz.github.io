@@ -118,5 +118,5 @@ High-power rockets are large and powerful, so they have to be planned, built and
 **Tools:** OpenRocket, SolidWorks (supporting role)
 :::
 
-![Club members with their high-power rockets after certification.](images/rocketry-team.jpg){fig-alt="Seven club members standing in a field, each holding a tall, differently painted high-power rocket"}
+![Club members with their high-power rockets after certification.](images/rocketry-team.jpg){fig-alt="Seven people standing in a grassy field, each beside a tall, differently painted high-power rocket"}
 :::
