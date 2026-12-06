@@ -1,0 +1,122 @@
+---
+title: "Research & Projects"
+pagetitle: "Research & Projects | Brynna Bentz"
+---
+
+<p class="lede">My research focuses on computational fluid dynamics (CFD) and flow analysis. I use simulation to study how fluids move and transfer heat, from boiling in tiny channels to flow through pipes and ducts, and I use machine learning to predict simulation results. I also design and build the physical tools for testing airflow, including a modular wind tunnel.</p>
+
+::: {.entry}
+### Implementation of Artificial Neural Network (ANN) to Predict Computational Fluid Dynamics Results for the Planar Poiseuille and 2D/3D Pipe Flows – Schreyer Thesis
+
+::: {.meta}
+Schreyer Honors Thesis · Advisor: Dr. Hooman Enayati · May 2026 – Present
+:::
+
+::: {.subtitle}
+Teaching a neural network to predict fluid flow
+:::
+
+Computational fluid dynamics (CFD) software can predict how fluids move, but each simulation is expensive to run. I simulate flow through ducts and pipes in Ansys Fluent, then use those results to train artificial neural networks that predict velocity, pressure drop, wall shear stress and heat transfer. My models reach an R² of at least 0.98 across all predictions. I presented this work as an oral presentation at the American Physical Society Division of Fluid Dynamics Annual Meeting in November 2026.
+
+::: {.tools}
+**Tools:** Python, PyTorch, PyFluent, Ansys Fluent
+:::
+
+![Presenting this work at the American Physical Society Division of Fluid Dynamics Annual Meeting, Orlando, FL, November 23, 2026.](images/aps-talk.jpg){fig-alt="Brynna Bentz speaking at a podium on stage beside a large screen showing her talk title slide, at the APS Division of Fluid Dynamics Annual Meeting in Orlando"}
+:::
+
+::: {.entry}
+### CFD Simulation of Minichannel Boiling
+
+::: {.meta}
+Undergraduate research · Penn State Berks · August 2026 – Present
+:::
+
+::: {.subtitle}
+Watching liquid turn to vapor inside a tiny channel
+:::
+
+Boiling in very small channels is an efficient way to carry heat away, which matters for compact cooling systems. I'm building computer simulations of R134a refrigerant boiling in a U-shaped channel using Ansys Fluent's Volume of Fluid (VOF) model, which tracks where liquid and vapor sit as the fluid flows. I set up the boundary conditions and solver settings to keep the simulation stable, and I plan and document each parametric variation so results stay traceable and comparable between runs. I present my progress to an industry partner in regular update meetings.
+
+::: {.tools}
+**Tools:** Ansys Fluent (VOF multiphase model), Ansys DesignModeler and Meshing
+:::
+
+![Vapor volume fraction (0 = liquid, 1 = vapor) in a U-shaped minichannel, simulated in Ansys Fluent.](images/boiling.png){fig-alt="Color contour of vapor volume fraction in a U-shaped minichannel simulation, mostly liquid (blue) with vapor regions near the bends"}
+:::
+
+::: {.entry}
+### Capstone Design: Pump Impeller and Test Rig (In Progress)
+
+::: {.meta}
+Penn State Berks · August 2026 – Present
+:::
+
+::: {.subtitle}
+Sponsored by Somat, a manufacturer of waste-reduction equipment
+:::
+
+Somat needs a stainless-steel impeller so one of its existing pumps can also serve as a water return pump, because the original part is hard to source. Before we design it, our team is making sure the test rig that measures pump performance gives accurate data. I updated the rig's code so the head calculation includes velocity-dependent terms, and I reviewed the existing Fusion 360 model of the rig and updated it to reflect our recent design choices. We haven't built the modifications yet. I've also studied the existing CFD simulations, because I'll lead the CFD analysis when we reach the impeller design. I email with the sponsor, and our team has presented three design reviews.
+
+::: {.tools}
+**Tools:** Arduino, Fusion 360, Ansys CFX (upcoming)
+:::
+
+![Fusion 360 model of the pump performance test rig, originally built by earlier student teams and updated by our team to reflect recent design choices.](images/capstone-rig-cad.jpg){fig-alt="Fusion 360 render of a pump test rig: a motor and pump at the bottom connected by pipes, valves and gauges to a large tank above"}
+:::
+
+::: {.entry}
+### AeROAR Dynamics: A Modular Wind Tunnel
+
+::: {.meta}
+Wind Tunnel Research Group · Penn State Berks · January 2024 – Present
+:::
+
+::: {.subtitle}
+Designing and building a wind tunnel that can be taken apart and reconfigured
+:::
+
+A wind tunnel shows how air moves around a design, so researchers can test it before building the real thing. Our team is building a modular wind tunnel at Penn State Berks for use in university aerodynamics research. It has four sections: a drive source that moves the air, a contraction that speeds up and straightens the flow, a test section that holds models and sensors, and a diffuser that slows the air as it exits. I developed the CAD models and technical drawings in SolidWorks and machined the test section to the drawing tolerances. The project was inspired by a local wind turbine company's need to compare turbine designs. It is ongoing.
+
+::: {.tools}
+**Tools:** SolidWorks, milling, literature review. Presented as a poster at the Berks Undergraduate Research and Creativity Symposium, April 24, 2026.
+:::
+
+![Poster presented at the Berks Undergraduate Research and Creativity Symposium, April 24, 2026. [Download the poster (PDF)](files/AeROAR_Dynamics_Poster.pdf).](images/wind-tunnel-poster.jpg){fig-alt="Research poster titled AeROAR Dynamics: A Modular Wind Tunnel, showing sketches of the drive source, contraction, test section and diffuser, plus photos of test section fabrication"}
+:::
+
+::: {.entry}
+### Boiler Feedwater and Reheat Steam Modeling
+
+::: {.meta}
+Worley, Mechanical Engineering Intern · two summers (May–August 2025 and May–August 2026)
+:::
+
+Power plants move water and steam through pumps, pipes and heat exchangers at high pressure, and the equipment has to be sized correctly. Both summers, I did pump sizing calculations for a water treatment plant to verify equipment requirements. In my first summer, I modeled a high-pressure boiler feedwater system in AFT Fathom to determine design parameters. In my second, I reviewed reheat steam calculations for a combined cycle power plant in AFT Arrow, keeping the comparative error under 3%. I presented my findings to company leadership at the end of each summer.
+
+::: {.tools}
+**Tools:** AFT Fathom, AFT Arrow, engineering drawings (P&IDs, heat and material balances, general arrangements)
+:::
+
+::: {layout-ncol=2}
+![Presenting my boiler feedwater modeling project at the internship final presentation, August 2025.](images/worley-title.jpg){fig-alt="Brynna Bentz standing beside a screen showing the title slide Boiler Feedwater System Modeling, Internship Final Presentation"}
+
+![Key takeaways from the first-summer final presentation: technical knowledge and technical communication.](images/worley-takeaways.jpg){fig-alt="Brynna Bentz presenting a Key Takeaways slide listing technical knowledge and technical communication skills"}
+:::
+:::
+
+::: {.entry}
+### High-Power Rocketry: Level 1 Certification Build
+
+::: {.meta}
+Penn State Berks Model Rocketry Club · August 2024 – May 2025
+:::
+
+High-power rockets are large and powerful, so they have to be planned, built and launched carefully. Through the Model Rocketry Club, seven members, including me, earned Tripoli Rocketry Association (TRA) Level 1 certification, each by building their own rocket. As Secretary and Event Coordinator, I organized the build schedule and procedures, processed material orders, and coordinated launch-day logistics, including member attendance, transportation and safety protocols. In collaboration with club leadership, I developed the rocket design the members built from, thinking through how it would be assembled and making sure the engineering decisions were sound. I also assisted with the OpenRocket flight simulations and SolidWorks models.
+
+::: {.tools}
+**Tools:** OpenRocket, SolidWorks (supporting role)
+:::
+
+![Club members with their high-power rockets after certification.](images/rocketry-team.jpg){fig-alt="Seven club members standing in a field, each holding a tall, differently painted high-power rocket"}
+:::
