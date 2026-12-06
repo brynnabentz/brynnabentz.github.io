@@ -1,0 +1,43 @@
+---
+pagetitle: "Brynna Bentz | About"
+---
+
+<div class="hero">
+<img class="portrait" src="images/headshot.jpg" alt="Portrait of Brynna Bentz smiling, outdoors on the Penn State Berks campus" width="190" height="190">
+<div>
+<div class="name" role="heading" aria-level="1">Brynna Bentz</div>
+<p class="tagline">Mechanical engineering student | Schreyer Honors Scholar | Cohen-Hammel Fellow</p>
+<p class="affil">The Pennsylvania State University, Berks</p>
+<div class="hero-links">
+<a class="pill solid" href="files/Brynna_Bentz_CV.pdf">Download CV</a>
+<a class="pill" href="mailto:brynna.bentz@gmail.com">Email</a>
+<a class="pill" href="https://www.linkedin.com/in/brynnabentz/">LinkedIn</a>
+</div>
+</div>
+</div>
+
+I'm a senior mechanical engineering student at Penn State Berks, focused on computational fluid dynamics and flow analysis. My honors thesis uses neural networks to predict CFD results, and I presented it at the American Physical Society Division of Fluid Dynamics Annual Meeting in Orlando.
+
+I grew up in Shillington, Pennsylvania, and attended Governor Mifflin High School. I enjoy creating opportunities for other students, from leading STEM activities in local schools as my Cohen-Hammel project to organizing company tours and speaker events while serving as ASME chapter president.
+
+*Outside engineering, I'm a percussionist. I instructed my high school's marching band front ensemble, teach lessons and perform locally.*
+
+<div class="about-photo">
+<img src="images/headshot-wide.jpg" alt="Brynna Bentz standing outdoors among flowering shrubs on the Penn State Berks campus" width="1400" height="933" loading="lazy">
+</div>
+
+## Recent updates
+
+<ul class="updates">
+<li><span class="when">December 3, 2026</span><span>Presented capstone project design review.</span></li>
+<li><span class="when">November 23, 2026</span><span>Presented my neural network research at the American Physical Society Division of Fluid Dynamics Annual Meeting in Orlando, FL.</span></li>
+<li><span class="when">November 10 and 12, 2026</span><span>Led a hands-on science activity for 80 second grade students at Shiloh Hills Elementary School.</span></li>
+</ul>
+
+## Explore
+
+<div class="explore">
+<a href="research.html"><strong>Research & Projects</strong><span>CFD, machine learning, experiments and design work</span></a>
+<a href="service.html"><strong>Service</strong><span>STEM outreach for young students and leadership</span></a>
+<a href="cv.html"><strong>CV</strong><span>Education, experience, honors and skills</span></a>
+</div>

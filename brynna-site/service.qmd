@@ -1,0 +1,116 @@
+---
+title: "Service"
+pagetitle: "Service | Brynna Bentz"
+---
+
+<p class="lede">My service work centers on STEM outreach for young students. As my Cohen-Hammel Fellowship project, I lead hands-on design challenges and activities for elementary and middle school students in the Greater Reading area to increase interest in STEM careers. I also organize career development opportunities for my fellow students at Penn State Berks through ASME, to foster industry connections among undergraduate students.</p>
+
+## Cohen-Hammel Fellowship Project: STEM Education Outreach
+
+::: {.entry}
+### Career Discovery Activity, Shiloh Hills Elementary School
+
+::: {.meta}
+Cohen-Hammel Fellowship Project · November 2026 · Organizer
+:::
+
+I organized and led a hands-on science activity for 80 second grade students across two sessions. I coordinated with the classroom teacher and Penn State Berks student volunteers, and I scheduled planning meetings with a small team to design the activity. Each student received a cup holding a mix of dirt, coarse sand, pebbles and biodegradable glitter. They wrote down a hypothesis about what was inside, filtered out the water, and used tweezers to separate and identify the materials.
+
+![Second grade students separating a mixture during a career discovery class at Shiloh Hills Elementary School.](images/mixture-activity.jpg){fig-alt="Second grade students wearing blue gloves sort through cups of soil and sand at a cafeteria table while a volunteer stands behind them"}
+:::
+
+::: {.entry}
+### Paper Rocket Engineering Outreach
+
+::: {.meta}
+Cohen-Hammel Fellowship Project · April 2025 – April 2026 · Organizer and Presenter
+:::
+
+Students design, build and decorate their own paper rockets, then launch them outdoors with compressed-air launchers. The activity runs over two class periods, one for building and one for launching, and begins with a short presentation on the engineering design process. I coordinated with the teachers, recruited volunteers from my campus clubs and presented to the students. The activity and launchers were designed and built by a volunteer. I have run it three times, reaching 187 students:
+
+- **April 2025:** Shiloh Hills Elementary School, 3rd grade career discovery classes, 80 students
+- **October 2025:** Mifflin Park Gifted Education Program, 7 students in grades 1–4
+- **April 2026:** Shiloh Hills Elementary School, 3rd grade career discovery classes, 100 students
+
+For the 2026 run, I designed a survey, given before and after the activity, to assess how it affected students' perceptions of STEM. Overall, students showed a better understanding of what STEM and engineering are and more interest in these careers.
+
+::: {layout-ncol=2}
+![Students building paper rockets at the Mifflin Park Gifted Education Program, October 2025.](images/rocket-building.jpg){fig-alt="Elementary students cutting and taping colored paper fins onto rocket tubes at a table while a volunteer looks on" group="rockets"}
+
+![Launch day at Shiloh Hills Elementary School, April 2026.](images/rocket-launch.jpg){fig-alt="A volunteer points skyward as a green paper rocket flies above a launcher on a sunny field" group="rockets"}
+
+![Introducing the engineering design process to students, April 2026.](images/rocket-stage.jpg){fig-alt="Volunteers on a school stage presenting to seated elementary students, with a large rocket standing beside them" group="rockets"}
+
+![Volunteers from campus clubs at Shiloh Hills Elementary School, April 2026.](images/rocket-volunteers.jpg){fig-alt="A group of eleven student volunteers posing in the school entrance with a large rocket and launcher parts" group="rockets"}
+:::
+:::
+
+## Outreach through Student Organizations
+
+::: {.entry}
+### FiERCE (Futures in Engineering: Role Models Can Empower)
+
+::: {.meta}
+August 2023 – Present · Volunteer
+:::
+
+Most Fridays each month, FiERCE brings together middle and high school students from the Reading School District for hands-on engineering activities, in groups of about 10 to 25. Each volunteer leads a small group of students through a design challenge. Activities have included a marble roller coaster race, programming a robot through an obstacle course, designing a popsicle stick bridge to hold weight, and adapting existing toys with accessible buttons for children with motor disabilities, including at Toy Adaptation Day with the Berks County IU.
+
+::: {layout-ncol=2}
+![Volunteers and students programming robots through an obstacle course.](images/fierce-robots.jpg){fig-alt="Students gather around a floor course of cardboard tunnels and tape lines while programming small robots" group="fierce"}
+
+![Adapting toys with accessible buttons at Toy Adaptation Day, hosted by the Berks County IU, 2025.](images/fierce-toys.jpg){fig-alt="Participants in matching black shirts sorting plush toys into paper bags around a table" group="fierce"}
+:::
+:::
+
+::: {.entry}
+### Career Discovery Partnership, Governor Mifflin Middle School
+
+::: {.meta}
+ASME Volunteer Project · December 2023 – April 2024 · Organizer and Volunteer Facilitator
+:::
+
+I reached out to a teacher at the school to find a way for our ASME students to volunteer, and we built a partnership with her 8th grade career discovery classes, about 30 students in two classes. I coordinated with the teacher, recruited student volunteers and facilitated a student group alongside them. In the fall project, students identified problems with no good solution, brainstormed ideas, formed teams of three or fewer and designed their own inventions. I returned in January 2024 to help judge their projects. In April 2024, a schedule change meant we had to adapt at the last minute, so students took on a marble race challenge, designing a track that makes the marble travel as slowly as possible. This partnership inspired me to apply to the Cohen-Hammel program.
+
+::: {layout-ncol=3}
+![Students brainstorming problems to solve during the invention project, December 2023.](images/mifflin-brainstorm-1.jpg){fig-alt="A volunteer stands at a whiteboard covered in a problems mind map while students sit at desks" group="mifflin"}
+
+![Brainstorming ideas to improve everyday problems, December 2023.](images/mifflin-brainstorm-2.jpg){fig-alt="A volunteer stands in front of a whiteboard mind map of student-generated problems and solutions" group="mifflin"}
+
+![Students building a slow marble track, April 2024.](images/mifflin-marble.jpg){fig-alt="Five students tape cardboard tubes together into a long sloped marble track on a classroom desk" group="mifflin"}
+:::
+:::
+
+## Leadership
+
+::: {.entry}
+### Industry Exposure for Students: Company Tours and Speaker Events
+
+::: {.meta}
+ASME (Collegiate Chapter) · August 2025 – May 2026 · President
+:::
+
+I created opportunities for students to experience industry settings firsthand, organizing seven company tours and four speaker events open to the whole campus. I planned five of the tours from start to finish, contacting the companies, setting the times and coordinating volunteers, and recruited volunteers for the other two. Students toured sites including Brentwood Industries and ebm-papst. Attendance at club events tripled, and the club was named Penn State Berks Club of the Year.
+
+::: {layout-ncol=2}
+![ASME members touring Brentwood Industries, February 2026.](images/asme-brentwood.jpg){fig-alt="A group of students and company hosts standing together on a staircase inside Brentwood Industries" group="asme"}
+
+![ASME members touring ebm-papst, September 2025.](images/asme-ebm.jpg){fig-alt="Six people in safety glasses standing in front of warehouse shelving at ebm-papst" group="asme"}
+:::
+:::
+
+::: {.entry}
+### Fidget Toy and Ornament Fundraiser for Four Diamonds
+
+::: {.meta}
+ASME and Berks Benefitting THON · December 2025 · President, ASME (Collegiate Chapter)
+:::
+
+As ASME president, I organized a collaboration with Berks Benefitting THON in which engineering students produced 3D printed fidget toys and laser cut ornaments to sell over the holiday season. The sales raised over $200 for the Four Diamonds Foundation, which supports children with cancer, and set a precedent for club collaborations with Berks Benefitting THON. I coordinated with Berks Benefitting THON, set the production schedule and 3D printed most of the fidget toys.
+
+::: {layout-ncol=2}
+![3D printed fidget toys made by ASME engineering students for the Four Diamonds fundraiser.](images/fidget-closeup.jpg){fig-alt="Four 3D printed fidget toys: a blue ring spinner, a green gear spinner, a green articulated lizard and a purple octopus" group="fidget"}
+
+![The fundraiser table, December 2025.](images/fidget-table.jpg){fig-alt="Two students seated behind a table of fidget toys and ornaments under a sign reading Fidget Toy and Ornament Fundraiser" group="fidget"}
+:::
+:::
