@@ -49,20 +49,20 @@ Boiling in very small channels is an efficient way to carry heat away, which mat
 ### Capstone Design: Pump Impeller and Test Rig (In Progress)
 
 ::: {.meta}
-Penn State Berks · August 2026 – Present
+Simulation Specialist and Project Facilitator · Penn State Berks · August 2026 – Present
 :::
 
 ::: {.subtitle}
 Sponsored by Somat, a manufacturer of waste-reduction equipment
 :::
 
-Somat needs a stainless-steel impeller so one of its existing pumps can also serve as a water return pump, because the original part is hard to source. Before we design it, our team is making sure the test rig that measures pump performance gives accurate data. I updated the rig's code so the head calculation includes velocity-dependent terms, and I reviewed the existing Fusion 360 model of the rig and updated it to reflect our recent design choices. We haven't built the modifications yet. I've also studied the existing CFD simulations, because I'll lead the CFD analysis when we reach the impeller design. I email with the sponsor, and our team has presented three design reviews.
+Somat needs a stainless-steel impeller so one of its existing pumps can also serve as a water return pump, because the original part is hard to source. Before we design it, our team is making sure the test rig that measures pump performance gives accurate data. I programmed an updated head calculation, including velocity-dependent terms, into the rig's existing PLC code, and I implemented design updates in the existing Autodesk Fusion model of the rig. We haven't built the modifications yet. I've also studied the existing CFD simulations, because I'll lead the CFD analysis when we reach the impeller design. I email with the sponsor, and our team has presented three design reviews.
 
 ::: {.tools}
-**Tools:** Arduino, Fusion 360, Ansys CFX (upcoming)
+**Tools:** Arduino, Autodesk Fusion, Ansys CFX (upcoming)
 :::
 
-![Fusion 360 model of the pump performance test rig, originally built by earlier student teams and updated by our team to reflect recent design choices.](images/capstone-rig-cad.jpg){fig-alt="Fusion 360 render of a pump test rig: a motor and pump at the bottom connected by pipes, valves and gauges to a large tank above"}
+![Autodesk Fusion model of the pump performance test rig, originally built by earlier student teams and updated by our team to reflect recent design choices.](images/capstone-rig-cad.jpg){fig-alt="Autodesk Fusion render of a pump test rig: a motor and pump at the bottom connected by pipes, valves and gauges to a large tank above"}
 :::
 
 ::: {.entry}
@@ -95,7 +95,7 @@ Worley, Mechanical Engineering Intern · two summers (May–August 2025 and May�
 Power plants move water and steam through pumps, pipes and heat exchangers at high pressure, and the equipment has to be sized correctly. Both summers, I did pump sizing calculations for a water treatment plant to verify equipment requirements. In my first summer, I modeled a high-pressure boiler feedwater system in AFT Fathom to determine design parameters. In my second, I reviewed reheat steam calculations for a combined cycle power plant in AFT Arrow, keeping the comparative error under 3%. I presented my findings to company leadership at the end of each summer.
 
 ::: {.tools}
-**Tools:** AFT Fathom, AFT Arrow, engineering drawings (P&IDs, heat and material balances, general arrangements)
+**Tools:** AFT Fathom, AFT Arrow, engineering drawings (P&IDs, Heat and Mass Balances (HMBs), General Arrangements (GAs))
 :::
 
 ::: {layout-ncol=2}

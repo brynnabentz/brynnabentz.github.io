@@ -16,11 +16,11 @@ pagetitle: "Brynna Bentz | About"
 </div>
 </div>
 
-I'm a senior mechanical engineering student at Penn State Berks, focused on computational fluid dynamics and flow analysis. My honors thesis uses neural networks to predict CFD results, and I presented it at the American Physical Society Division of Fluid Dynamics Annual Meeting in Orlando.
+I am a senior mechanical engineering student at Penn State Berks, focused on computational fluid dynamics (CFD) and flow analysis. I am currently conducting research on using neural networks to predict CFD simulation results for my honors thesis, as well as investigating volume of fluid (VOF) methods to simulate minichannel boiling.
 
-I grew up in Shillington, Pennsylvania, and attended Governor Mifflin High School. I enjoy creating opportunities for other students, from leading STEM activities in local schools as my Cohen-Hammel project to organizing company tours and speaker events while serving as ASME chapter president.
+I grew up in Shillington, Pennsylvania, and attended Governor Mifflin High School. At Penn State Berks, I enjoy creating opportunities for other students, from leading STEM activities in local schools as my Cohen-Hammel project to organizing company tours and speaker events during my time serving on the executive board for several on-campus engineering clubs.
 
-*Outside engineering, I'm a percussionist. I instructed my high school's marching band front ensemble, teach lessons and perform locally.*
+Outside of the classroom, I am a musician and frequently play percussion in concerts around the community. I have instructed for the Governor Mifflin Marching Band and taught private lessons for local students.
 
 <div class="about-photo">
 <img src="images/headshot-wide.jpg" alt="Brynna Bentz standing outdoors among flowering shrubs on the Penn State Berks campus" width="1400" height="933" loading="lazy">
